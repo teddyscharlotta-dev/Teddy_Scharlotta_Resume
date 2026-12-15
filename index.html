@@ -120,18 +120,18 @@
   <p class="updated" id="updated"></p>
 
   <div class="actions">
-    <a class="btn primary" href="Theodore_Scharlotta_Resume.pdf" download>Download PDF</a>
-    <a class="btn" href="Theodore_Scharlotta_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+    <a class="btn primary" href="Theodore_Scharlotta_Resume.pdf.pdf" download="Theodore_Scharlotta_Resume.pdf">Download PDF</a>
+    <a class="btn" href="Theodore_Scharlotta_Resume.pdf.pdf" target="_blank" rel="noopener">Open in new tab</a>
     <a class="btn" href="https://teddyscharlotta-dev.github.io/">See my projects</a>
   </div>
 
   <p class="phone-note">Tap Download PDF or Open in new tab to view the resume.</p>
 
   <div class="viewer">
-    <object data="Theodore_Scharlotta_Resume.pdf#navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Resume of Teddy Scharlotta">
+    <object data="Theodore_Scharlotta_Resume.pdf.pdf#navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Resume of Teddy Scharlotta">
       <p class="fallback">
         Your browser can't show the PDF on this page.
-        <a href="Theodore_Scharlotta_Resume.pdf">Open the resume</a> instead.
+        <a href="Theodore_Scharlotta_Resume.pdf.pdf">Open the resume</a> instead.
       </p>
     </object>
   </div>
@@ -150,7 +150,7 @@
   (function () {
     var out = document.getElementById("updated");
     try {
-      fetch("Theodore_Scharlotta_Resume.pdf", { method: "HEAD", cache: "no-cache" })
+      fetch("Theodore_Scharlotta_Resume.pdf.pdf", { method: "HEAD", cache: "no-cache" })
         .then(function (r) {
           var lm = r.ok && r.headers.get("Last-Modified");
           if (!lm) return;
