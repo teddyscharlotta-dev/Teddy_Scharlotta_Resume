@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Teddy Scharlotta</title>
+<meta name="description" content="Resume of Theodore (Teddy) Scharlotta, chemical engineering and chemistry student at Rose-Hulman Institute of Technology.">
+<style>
+  :root {
+    color-scheme: light;
+    --bg:         #fcfcfb;
+    --surface:    #ffffff;
+    --border:     #e3e2dd;
+    --text:       #16160f;
+    --text-muted: #52514e;
+    --accent:     #8a1c1c;
+    --max:        64rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg:         #16161a;
+      --surface:    #1f1f23;
+      --border:     #33333a;
+      --text:       #f4f4f2;
+      --text-muted: #b6b5ae;
+      --accent:     #e0736f;
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+  a { color: var(--accent); }
+
+  header.site { border-bottom: 1px solid var(--border); background: var(--surface); }
+  header.site .wrap {
+    display: flex; flex-wrap: wrap; align-items: baseline;
+    gap: 8px 24px; padding-top: 18px; padding-bottom: 18px;
+  }
+  .brand { font-weight: 600; font-size: 1.05rem; color: var(--text); text-decoration: none; }
+  nav.site { margin-left: auto; display: flex; flex-wrap: wrap; gap: 20px; }
+  nav.site a { color: var(--text-muted); text-decoration: none; font-size: 0.92rem; }
+  nav.site a:hover, nav.site a[aria-current="page"] { color: var(--accent); }
+
+  main { padding: 44px 0 72px; }
+  .eyebrow {
+    text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.74rem;
+    font-weight: 600; color: var(--accent); margin: 0 0 10px;
+  }
+  h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; }
+  .lede { font-size: 1.12rem; color: var(--text-muted); max-width: 62ch; margin: 0 0 6px; }
+  .updated { font-size: 0.86rem; color: var(--text-muted); margin: 0 0 20px; min-height: 1.4em; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; }
+  .btn {
+    display: inline-block; padding: 8px 18px;
+    border: 1px solid var(--accent); border-radius: 6px;
+    color: var(--accent); text-decoration: none;
+    font-size: 0.92rem; font-weight: 600;
+    transition: background-color .15s ease, color .15s ease;
+  }
+  .btn.primary, .btn:hover { background: var(--accent); color: var(--surface); }
+  .btn.primary:hover { filter: brightness(1.1); }
+
+  .viewer {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .viewer object {
+    display: block;
+    width: 100%;
+    height: min(140vw, 1150px);
+    border: 0;
+  }
+  .viewer .fallback { padding: 24px; margin: 0; color: var(--text-muted); }
+
+  /* Phone browsers rarely show an embedded PDF well, so use the buttons instead. */
+  .phone-note { display: none; color: var(--text-muted); font-size: 0.92rem; }
+  @media (max-width: 700px) {
+    .viewer { display: none; }
+    .phone-note { display: block; }
+  }
+
+  footer.site {
+    border-top: 1px solid var(--border);
+    padding: 24px 0 40px;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://teddyscharlotta-dev.github.io/">Teddy Scharlotta</a>
+    <nav class="site">
+      <a href="https://teddyscharlotta-dev.github.io/">Portfolio</a>
+      <a href="./" aria-current="page">Resume</a>
+      <a href="https://www.linkedin.com/in/theodore-scharlotta-0956a5358">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <p class="eyebrow">Chemical Engineering &amp; Chemistry · Rose-Hulman Institute of Technology</p>
+  <h1>Resume</h1>
+  <p class="lede">Theodore (Teddy) Scharlotta</p>
+  <p class="updated" id="updated"></p>
+
+  <div class="actions">
+    <a class="btn primary" href="Theodore_Scharlotta_Resume.pdf" download>Download PDF</a>
+    <a class="btn" href="Theodore_Scharlotta_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+    <a class="btn" href="https://teddyscharlotta-dev.github.io/">See my projects</a>
+  </div>
+
+  <p class="phone-note">Tap Download PDF or Open in new tab to view the resume.</p>
+
+  <div class="viewer">
+    <object data="Theodore_Scharlotta_Resume.pdf#navpanes=0&amp;view=FitH" type="application/pdf" aria-label="Resume of Teddy Scharlotta">
+      <p class="fallback">
+        Your browser can't show the PDF on this page.
+        <a href="Theodore_Scharlotta_Resume.pdf">Open the resume</a> instead.
+      </p>
+    </object>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    Teddy Scharlotta · Chemical Engineering &amp; Chemistry · Rose-Hulman Institute of Technology
+  </div>
+</footer>
+
+<script>
+  // Shows when the PDF was last published, so readers can tell it is current.
+  (function () {
+    var out = document.getElementById("updated");
+    try {
+      fetch("Theodore_Scharlotta_Resume.pdf", { method: "HEAD", cache: "no-cache" })
+        .then(function (r) {
+          var lm = r.ok && r.headers.get("Last-Modified");
+          if (!lm) return;
+          var d = new Date(lm);
+          if (isNaN(d)) return;
+          out.textContent = "Last updated " + d.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+        })
+        .catch(function () {});
+    } catch (e) {}
+  })();
+</script>
+
+</body>
+</html>
